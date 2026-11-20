@@ -45,6 +45,7 @@ and at the end it is a project you can show in your portfolio.
 | 08 | [Lists](lesson-08) | `[ ]`, indexes, `append` `remove` `pop`, `in` | [watch](https://youtu.be/yoGBpWyre-c) |
 | 09 | [For Loops](lesson-09) | `for`, `range`, `enumerate`, nested loops | [watch](https://youtu.be/ISMW29Xmmpc) |
 | 10 | [Functions](lesson-10) | `def`, parameters, `return`, defaults, `main()` | [watch](https://youtu.be/bXe2rJWFJG4) |
+| 11 | [Dictionaries](lesson-11) | `{ key: value }`, `get`, `items()`, an item database | [watch](https://youtu.be/_BoMBvuR6Cw) |
 
 ## Roadmap
 
