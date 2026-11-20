@@ -43,6 +43,7 @@ and at the end it is a project you can show in your portfolio.
 | 06 | [While Loops](lesson-06) | `while`, `break`, counters, the game loop | [watch](https://youtu.be/py4ObIZg8C8) |
 | 07 | [Random](lesson-07) | `import random`, `randint` `random` `choice`, loot tables | [watch](https://youtu.be/cnfHt83m2VU) |
 | 08 | [Lists](lesson-08) | `[ ]`, indexes, `append` `remove` `pop`, `in` | [watch](https://youtu.be/yoGBpWyre-c) |
+| 09 | [For Loops](lesson-09) | `for`, `range`, `enumerate`, nested loops | [watch](https://youtu.be/ISMW29Xmmpc) |
 
 ## Roadmap
 
