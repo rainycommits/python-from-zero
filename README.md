@@ -50,6 +50,7 @@ and at the end it is a project you can show in your portfolio.
 | 13 | [Classes](lesson-13) | `class`, `__init__`, `self`, attributes and methods | [watch](https://youtu.be/Hf2m0W5GERM) |
 | 14 | [Objects Working Together](lesson-14) | a `Monster` class, `__str__`, objects calling each other | [watch](https://youtu.be/NR4hlyP5b4g) |
 | 15 | [Inheritance](lesson-15) | parent classes, `super()`, overriding, `isinstance()`, a boss | [watch](https://youtu.be/u7X8gJUC_b0) |
+| 16 | [Errors](lesson-16) | `try` `except` `else`, `raise`, a town menu that never crashes | [watch](https://youtu.be/8JZ6aTMHaoc) |
 
 ## Roadmap
 
