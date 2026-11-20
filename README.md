@@ -40,6 +40,7 @@ and at the end it is a project you can show in your portfolio.
 | 03 | [Input & Strings](lesson-03) | `input()`, f-strings, `.strip()` `.title()` `.upper()` `len()` | [watch](https://youtu.be/3m4wi8zaf_w) |
 | 04 | [Math](lesson-04) | `+ - * /` `// % **`, `max` `min` `round` | [watch](https://youtu.be/ZYIbtY3J030) |
 | 05 | [If / Else](lesson-05) | `if` `elif` `else`, comparisons, `and` `or` `not` | [watch](https://youtu.be/E9m9kKQ18Tk) |
+| 06 | [While Loops](lesson-06) | `while`, `break`, counters, the game loop | [watch](https://youtu.be/py4ObIZg8C8) |
 
 ## Roadmap
 
