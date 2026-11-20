@@ -51,6 +51,7 @@ and at the end it is a project you can show in your portfolio.
 | 14 | [Objects Working Together](lesson-14) | a `Monster` class, `__str__`, objects calling each other | [watch](https://youtu.be/NR4hlyP5b4g) |
 | 15 | [Inheritance](lesson-15) | parent classes, `super()`, overriding, `isinstance()`, a boss | [watch](https://youtu.be/u7X8gJUC_b0) |
 | 16 | [Errors](lesson-16) | `try` `except` `else`, `raise`, a town menu that never crashes | [watch](https://youtu.be/8JZ6aTMHaoc) |
+| 17 | [Save Files with JSON](lesson-17) | `with open`, `json`, `to_dict()` / `from_dict()` | coming soon |
 
 ## Roadmap
 
