@@ -39,6 +39,7 @@ and at the end it is a project you can show in your portfolio.
 | 02 | [Variables](lesson-02) | variables, `int` `float` `str` `bool`, `+=` `-=` | [watch](https://youtu.be/aRIeP9S51oc) |
 | 03 | [Input & Strings](lesson-03) | `input()`, f-strings, `.strip()` `.title()` `.upper()` `len()` | [watch](https://youtu.be/3m4wi8zaf_w) |
 | 04 | [Math](lesson-04) | `+ - * /` `// % **`, `max` `min` `round` | [watch](https://youtu.be/ZYIbtY3J030) |
+| 05 | [If / Else](lesson-05) | `if` `elif` `else`, comparisons, `and` `or` `not` | [watch](https://youtu.be/E9m9kKQ18Tk) |
 
 ## Roadmap
 
