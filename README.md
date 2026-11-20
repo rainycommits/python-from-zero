@@ -38,6 +38,7 @@ and at the end it is a project you can show in your portfolio.
 | 01 | [Your First Program](lesson-01) | `print`, strings, comments, `\n` and `\t`, ASCII art | [watch](https://youtu.be/cumsF-7xYpk) |
 | 02 | [Variables](lesson-02) | variables, `int` `float` `str` `bool`, `+=` `-=` | [watch](https://youtu.be/aRIeP9S51oc) |
 | 03 | [Input & Strings](lesson-03) | `input()`, f-strings, `.strip()` `.title()` `.upper()` `len()` | [watch](https://youtu.be/3m4wi8zaf_w) |
+| 04 | [Math](lesson-04) | `+ - * /` `// % **`, `max` `min` `round` | [watch](https://youtu.be/ZYIbtY3J030) |
 
 ## Roadmap
 
