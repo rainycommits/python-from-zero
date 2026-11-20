@@ -42,6 +42,7 @@ and at the end it is a project you can show in your portfolio.
 | 05 | [If / Else](lesson-05) | `if` `elif` `else`, comparisons, `and` `or` `not` | [watch](https://youtu.be/E9m9kKQ18Tk) |
 | 06 | [While Loops](lesson-06) | `while`, `break`, counters, the game loop | [watch](https://youtu.be/py4ObIZg8C8) |
 | 07 | [Random](lesson-07) | `import random`, `randint` `random` `choice`, loot tables | [watch](https://youtu.be/cnfHt83m2VU) |
+| 08 | [Lists](lesson-08) | `[ ]`, indexes, `append` `remove` `pop`, `in` | [watch](https://youtu.be/yoGBpWyre-c) |
 
 ## Roadmap
 
